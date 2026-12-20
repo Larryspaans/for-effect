@@ -1,1 +1,0 @@
-const e="fe_test_modus";function o(){try{const t=new URLSearchParams(window.location.search);return t.get("test")==="1"?(localStorage.setItem(e,"1"),!0):t.get("test")==="0"?(localStorage.removeItem(e),!1):localStorage.getItem(e)==="1"}catch{return!1}}function r(t){try{t?localStorage.setItem(e,"1"):localStorage.removeItem(e)}catch{}}export{o as i,r as z};
